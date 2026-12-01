@@ -19,6 +19,6 @@
     "check": "npm test && npm run validate && npm run build && npm run lint:html"
   },
   "devDependencies": {
-    "html-validate": "11.21.0"
+    "html-validate": "11.23.0"
   }
 }
